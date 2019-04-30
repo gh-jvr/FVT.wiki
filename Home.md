@@ -1,0 +1,1 @@
+En esta Wiki podrá encontrar tanto el manual de usuario de FVT como su manual de despliegue. Por favor, dirigase al apartado correspondiente para visualizarlo.
